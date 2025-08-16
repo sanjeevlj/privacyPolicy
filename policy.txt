@@ -1,0 +1,47 @@
+Privacy Policy for Linkport.in Applications
+Last Updated: August 16, 2025
+
+This Privacy Policy describes how Linkport.in ("we," "us," or "our") handles information in connection with your use of our mobile applications (the "App"). This policy applies to all applications published by Linkport.in.
+
+Your privacy is important to us. Our Apps are designed to be functional and useful, and we build them with your privacy in mind.
+
+1. Information We Collect
+Our approach to data collection is to gather only what is necessary for the App to function. The specific information collected varies depending on the App you are using.
+
+Usage Data: We may collect anonymous data about your interaction with the App, such as feature usage and crash reports. This data is used solely to improve the stability and functionality of our applications and is not linked to you personally.
+
+Device Permissions: Our Apps may request certain permissions to access your device's features. The specific permissions required depend on the App's functionality. For example, an app might request:
+
+Microphone Access: For apps that involve audio recording or analysis.
+
+Camera Access: For apps that require photo or video capabilities.
+
+Storage Access: For apps that need to save or load files from your device.
+Data accessed through these permissions is processed locally on your device unless otherwise stated.
+
+User-Provided Information: Some of our Apps may allow you to save configuration data, settings, or profiles. This information is stored locally on your device and is not transmitted to us.
+
+Personally Identifiable Information (PII): We do not collect any personally identifiable information. Our Apps do not require you to create an account, and they do not gather, transmit, or store any personal data such as your name, email address, location, or unique device identifiers.
+
+2. How We Use Your Information
+Any information or data accessed by our Apps is used exclusively to provide and improve the App's stated functionality. We do not use your data for advertising or marketing purposes.
+
+3. Data Storage and Security
+All data generated or saved by you within our Apps is stored locally and securely on your device. We do not have access to this data.
+
+4. Third-Party Services & Data Sharing
+We do not sell, trade, or otherwise transfer your information to outside parties. Some Apps may include optional features to connect to third-party services (e.g., importing data from a URL you provide). Use of these features is at your discretion. No data from your device is sent unless you initiate the action.
+
+5. Children's Privacy
+Our Apps are intended for a general or professional audience and are not directed at children under the age of 13. We do not knowingly collect any information from children.
+
+6. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy within the App or on our website. You are advised to review this Privacy Policy periodically for any changes.
+
+7. Contact Us
+If you have any questions about this Privacy Policy, please contact us:
+
+Linkport.in
+sales@linkport.in
+sd.sanjeev@gmail.com
+Delhi, India
